@@ -1,0 +1,8 @@
+{
+  "name": "MUKBANG MÔN HỌC",
+  "description": "Ứng dụng học tập thông minh với AI Tutor, giao diện hiện đại phong cách Apple/Teal Pastel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
